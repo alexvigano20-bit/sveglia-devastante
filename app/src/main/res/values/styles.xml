@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- COLORI FISSI: bianco #FFFFFF, blu elettrico #0066FF, ghiaccio #7FE0FF, nero #000000 -->
+    <style name="Tema" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#0066FF</item>
+        <item name="android:colorPrimaryDark">#0066FF</item>
+        <item name="android:colorAccent">#0066FF</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">#0066FF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+
+    <style name="Tema.Sveglia">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+    </style>
+</resources>

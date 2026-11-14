@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'it.vigano.svegliadevastante'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'it.vigano.svegliadevastante'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        personale {
+            storeFile file('sveglia.jks')
+            storePassword 'svegliadevastante'
+            keyAlias 'sveglia'
+            keyPassword 'svegliadevastante'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.personale
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    androidResources {
+        noCompress 'mp3'
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
