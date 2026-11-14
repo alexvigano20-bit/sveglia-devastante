@@ -31,7 +31,7 @@ final class Impostazioni {
     static int ora(Context c) { return p(c).getInt("ora", 6); }
     static int minuto(Context c) { return p(c).getInt("minuto", 0); }
     static int giorni(Context c) { return p(c).getInt("giorni", GIORNI_PREDEFINITI); }
-    static boolean calcolo(Context c) { return p(c).getBoolean("calcolo", true); }
+    static boolean calcolo(Context c) { return p(c).getBoolean("calcolo", false); }
     static String ultimaSuoneria(Context c) { return p(c).getString("ultimaSuoneria", ""); }
 
     static void salvaOrario(Context c, int ora, int minuto) {
